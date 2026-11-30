@@ -1,6 +1,6 @@
 # Exp-10--IMPLEMENTATION-OF-OPENING-AND-CLOSING
 
-## Name - YOGESh.S
+## Name - YOGESH.S
 ## Register Number - 212224230311
 
 ## Aim
